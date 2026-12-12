@@ -1,5 +1,6 @@
 @import "tailwindcss";
 
+<<<<<<< HEAD
 :root {
   --ink: #0f1b2d;
   --muted: #5b6778;
@@ -80,3 +81,7 @@ h1, h2, h3 { letter-spacing: -0.02em; }
   .nav a, .nav span { white-space: nowrap; }
   .sidebar-foot { margin-top: 0; }
 }
+=======
+:root { --ink: #14213d; --muted: #5c6b80; --line: #e4e8ee; --accent: #1b5e5a; }
+body { color: var(--ink); background: #fff; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+>>>>>>> b4bae64d4446c7c18e24a90449eddd44daa71feb

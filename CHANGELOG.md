@@ -1,5 +1,6 @@
 # Changelog
 
+<<<<<<< HEAD
 ## 0.3.0 - App shell, profile, application tracker
 - Sidebar navigation for signed-in pages
 - Editable profile with completion indicator
@@ -10,6 +11,8 @@
 - New landing page, login screen and dashboard design
 - Sign-in no longer hangs: errors are shown, timeouts added, activity logging cannot block login
 
+=======
+>>>>>>> b4bae64d4446c7c18e24a90449eddd44daa71feb
 ## 0.2.0 - Authentication and last activity
 - Sign up, sign in, sign out, forgot/reset password
 - Protected /dashboard

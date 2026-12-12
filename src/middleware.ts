@@ -28,4 +28,8 @@ export async function middleware(request: NextRequest) {
   return response;
 }
 
+<<<<<<< HEAD
 export const config = { matcher: ["/dashboard/:path*", "/profile/:path*", "/applications/:path*"] };
+=======
+export const config = { matcher: ["/dashboard/:path*"] };
+>>>>>>> b4bae64d4446c7c18e24a90449eddd44daa71feb
